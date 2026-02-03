@@ -1,0 +1,41 @@
+/* Enkel design-system-skiss med CSS-variabler.
+   Tanken är att ni själva kan bygga vidare här (färger, spacing, typografi osv.). */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Audiowide&display=swap');
+
+:root {
+  /* Färger */
+  --color-background: #161618;
+  --color-surface: #ffffff;
+  --color-text: #fff;
+  --color-primary: rgb(200, 0, 0);
+  --color-secondary: rgba(200, 0, 0, 0.25);
+  --filter-color: rgba(255, 0, 30, 0.15);
+  /* rgba(255, 0, 0, 0.25) red */
+  --font-primary: 'Poppins', sans-serif;
+
+  /* Övrigt */
+  --spacing-md: 1rem;
+  --radius-md: 8px;
+}
+
+/* Globala grundstilar */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-base);
+  background-color: var(--color-background);
+  color: var(--color-text);
+}
+#app {
+  max-width: 1920px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 2% 2% 0 2%;
+  font-family: "Poppins", sans-serif;
+}
